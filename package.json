@@ -1,0 +1,28 @@
+{
+  "name": "management-system",
+  "version": "1.0.0",
+  "description": "this is a library management backendfor the management of users and books #Routes and the endpoints",
+  "homepage": "https://github.com/sujata277/Management-system#readme",
+  "bugs": {
+    "url": "https://github.com/sujata277/Management-system/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/sujata277/Management-system.git"
+  },
+  "license": "ISC",
+  "author": "",
+  "type": "commonjs",
+  "main": "server.js",
+  "scripts": {
+    
+    "start": "node index.js",
+    "dev":"nodemon index.js"
+  },
+  "dependencies": {
+    "express": "^5.2.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.14"
+  }
+}
