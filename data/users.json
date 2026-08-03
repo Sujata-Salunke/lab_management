@@ -1,0 +1,112 @@
+[
+    {
+      "id": 1,
+      "name": "Rahul Sharma",
+      "email": "rahul.sharma@example.com",
+      "phone": "9876543210",
+      "role": "Student",
+      "membershipId": "LIB1001",
+      "borrowedBooks": [2, 5],
+      "fine": 0,
+      "status": "Active"
+    },
+    {
+      "id": 2,
+      "name": "Priya Patel",
+      "email": "priya.patel@example.com",
+      "phone": "9876543211",
+      "role": "Student",
+      "membershipId": "LIB1002",
+      "borrowedBooks": [1],
+      "fine": 50,
+      "status": "Active"
+    },
+    {
+      "id": 3,
+      "name": "Amit Verma",
+      "email": "amit.verma@example.com",
+      "phone": "9876543212",
+      "role": "Faculty",
+      "membershipId": "LIB1003",
+      "borrowedBooks": [3, 7],
+      "fine": 0,
+      "status": "Active"
+    },
+    {
+      "id": 4,
+      "name": "Sneha Kulkarni",
+      "email": "sneha.kulkarni@example.com",
+      "phone": "9876543213",
+      "role": "Student",
+      "membershipId": "LIB1004",
+      "borrowedBooks": [],
+      "fine": 0,
+      "status": "Active"
+    },
+    {
+      "id": 5,
+      "name": "Vikram Singh",
+      "email": "vikram.singh@example.com",
+      "phone": "9876543214",
+      "role": "Faculty",
+      "membershipId": "LIB1005",
+      "borrowedBooks": [4],
+      "fine": 100,
+      "status": "Active"
+    },
+    {
+      "id": 6,
+      "name": "Anjali Mehta",
+      "email": "anjali.mehta@example.com",
+      "phone": "9876543215",
+      "role": "Student",
+      "membershipId": "LIB1006",
+      "borrowedBooks": [],
+      "fine": 0,
+      "status": "Inactive"
+    },
+    {
+      "id": 7,
+      "name": "Rohan Gupta",
+      "email": "rohan.gupta@example.com",
+      "phone": "9876543216",
+      "role": "Student",
+      "membershipId": "LIB1007",
+      "borrowedBooks": [6, 8],
+      "fine": 25,
+      "status": "Active"
+    },
+    {
+      "id": 8,
+      "name": "Neha Joshi",
+      "email": "neha.joshi@example.com",
+      "phone": "9876543217",
+      "role": "Faculty",
+      "membershipId": "LIB1008",
+      "borrowedBooks": [],
+      "fine": 0,
+      "status": "Active"
+    },
+    {
+      "id": 9,
+      "name": "Arjun Deshmukh",
+      "email": "arjun.deshmukh@example.com",
+      "phone": "9876543218",
+      "role": "Student",
+      "membershipId": "LIB1009",
+      "borrowedBooks": [9],
+      "fine": 0,
+      "status": "Active"
+    },
+    {
+      "id": 10,
+      "name": "Admin User",
+      "email": "admin@library.com",
+      "phone": "9876543219",
+      "role": "Admin",
+      "membershipId": "ADMIN001",
+      "borrowedBooks": [],
+      "fine": 0,
+      "status": "Active"
+    }
+  ]

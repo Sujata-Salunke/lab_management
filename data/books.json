@@ -1,0 +1,112 @@
+[
+    {
+      "id": 1,
+      "title": "The Alchemist",
+      "author": "Paulo Coelho",
+      "category": "Fiction",
+      "isbn": "9780062315007",
+      "publishedYear": 1988,
+      "totalCopies": 10,
+      "availableCopies": 7,
+      "status": "Available"
+    },
+    {
+      "id": 2,
+      "title": "Atomic Habits",
+      "author": "James Clear",
+      "category": "Self Help",
+      "isbn": "9780735211292",
+      "publishedYear": 2018,
+      "totalCopies": 8,
+      "availableCopies": 4,
+      "status": "Available"
+    },
+    {
+      "id": 3,
+      "title": "Clean Code",
+      "author": "Robert C. Martin",
+      "category": "Programming",
+      "isbn": "9780132350884",
+      "publishedYear": 2008,
+      "totalCopies": 6,
+      "availableCopies": 2,
+      "status": "Available"
+    },
+    {
+      "id": 4,
+      "title": "The Pragmatic Programmer",
+      "author": "Andrew Hunt",
+      "category": "Programming",
+      "isbn": "9780135957059",
+      "publishedYear": 2019,
+      "totalCopies": 5,
+      "availableCopies": 3,
+      "status": "Available"
+    },
+    {
+      "id": 5,
+      "title": "Rich Dad Poor Dad",
+      "author": "Robert Kiyosaki",
+      "category": "Finance",
+      "isbn": "9781612680194",
+      "publishedYear": 1997,
+      "totalCopies": 9,
+      "availableCopies": 6,
+      "status": "Available"
+    },
+    {
+      "id": 6,
+      "title": "Think and Grow Rich",
+      "author": "Napoleon Hill",
+      "category": "Motivation",
+      "isbn": "9781585424337",
+      "publishedYear": 1937,
+      "totalCopies": 7,
+      "availableCopies": 5,
+      "status": "Available"
+    },
+    {
+      "id": 7,
+      "title": "Harry Potter and the Sorcerer's Stone",
+      "author": "J. K. Rowling",
+      "category": "Fantasy",
+      "isbn": "9780590353427",
+      "publishedYear": 1997,
+      "totalCopies": 12,
+      "availableCopies": 8,
+      "status": "Available"
+    },
+    {
+      "id": 8,
+      "title": "The Hobbit",
+      "author": "J. R. R. Tolkien",
+      "category": "Fantasy",
+      "isbn": "9780547928227",
+      "publishedYear": 1937,
+      "totalCopies": 10,
+      "availableCopies": 5,
+      "status": "Available"
+    },
+    {
+      "id": 9,
+      "title": "The Psychology of Money",
+      "author": "Morgan Housel",
+      "category": "Finance",
+      "isbn": "9780857197689",
+      "publishedYear": 2020,
+      "totalCopies": 6,
+      "availableCopies": 2,
+      "status": "Available"
+    },
+    {
+      "id": 10,
+      "title": "Deep Work",
+      "author": "Cal Newport",
+      "category": "Productivity",
+      "isbn": "9781455586691",
+      "publishedYear": 2016,
+      "totalCopies": 8,
+      "availableCopies": 4,
+      "status": "Available"
+    }
+  ]

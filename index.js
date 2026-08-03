@@ -7,6 +7,11 @@ app.get("/",(req,res)=>{
         message:"Home Page:-)"
     })
 })
+// app.all(`/{*any}`,(req,res)=>{
+//     res.status(500).json({
+//         message:"Not Built Yet"
+//     })
+// })
 app.listen(PORT,()=>{
     console.log(`server is up and running on http://localhost:${PORT}`)
 })
